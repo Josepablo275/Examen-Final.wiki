@@ -1,0 +1,1 @@
+Crear e implementar un sistema de cobros digitales por medio de un Código QR para la utilización de los juegos de una feria, de tal manera los clientes puedan escoger entre los distintos paquetes de juegos con un medio de pago de tarjetas de débito/crédito en la aplicación para evitar contacto físico.
